@@ -1,16 +1,13 @@
-## Hi there 👋
+# Anees Shaik
 
-<!--
-**aneesshaik006-cpu/aneesshaik006-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web projects with JavaScript, Express and PostgreSQL. Open to software development opportunities.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[TrustVault](https://github.com/aneesshaik006-cpu/turst-vault) is a document-sharing demo built with Express and PostgreSQL. It lets owners upload, organize and search PDF or PNG files and grant or revoke access. It includes role-based access and an activity review for administrators.
+
+The live demo is for synthetic files only and is not production-ready. See the repository for the README and implementation details.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/anees-shaik-449387301/)
